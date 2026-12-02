@@ -1,0 +1,10 @@
+{
+  "keys_target": 236,
+  "keys_translated": 226,
+  "lang": "ko",
+  "mod_id": "CommunityRealAgencyPack",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:fe7b06f20bce81222a57c34fe12fc5f4d5d3387b603430d7b84a8823f66ee128",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

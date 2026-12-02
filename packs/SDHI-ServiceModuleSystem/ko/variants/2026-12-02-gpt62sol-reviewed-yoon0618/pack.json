@@ -1,0 +1,10 @@
+{
+  "keys_target": 33,
+  "keys_translated": 32,
+  "lang": "ko",
+  "mod_id": "SDHI-ServiceModuleSystem",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:8856a007ee7c9f6653f9987ce1946ff32029beee26a82afe9a764acc15c8375a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

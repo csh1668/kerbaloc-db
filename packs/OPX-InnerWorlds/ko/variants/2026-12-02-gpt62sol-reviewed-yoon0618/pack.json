@@ -1,0 +1,10 @@
+{
+  "keys_target": 109,
+  "keys_translated": 109,
+  "lang": "ko",
+  "mod_id": "OPX-InnerWorlds",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:ef3168c02c481b1f27431a6795496404f0e5ace50fa13e80d270925ebc3191db",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

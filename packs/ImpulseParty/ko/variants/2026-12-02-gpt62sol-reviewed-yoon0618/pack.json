@@ -1,0 +1,10 @@
+{
+  "keys_target": 68,
+  "keys_translated": 67,
+  "lang": "ko",
+  "mod_id": "ImpulseParty",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:558be05f874341157da598163ae21fae4ace981f3b3a35fc4e519498a8d31e82",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

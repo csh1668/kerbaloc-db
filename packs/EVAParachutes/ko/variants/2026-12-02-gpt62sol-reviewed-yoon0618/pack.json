@@ -1,0 +1,10 @@
+{
+  "keys_target": 25,
+  "keys_translated": 24,
+  "lang": "ko",
+  "mod_id": "EVAParachutes",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e836b7aca9618103d4a976f09432c71c5618f353dccc64896dd54d25544c00cb",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

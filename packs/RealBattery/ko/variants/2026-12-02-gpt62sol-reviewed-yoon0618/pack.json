@@ -1,0 +1,10 @@
+{
+  "keys_target": 353,
+  "keys_translated": 332,
+  "lang": "ko",
+  "mod_id": "RealBattery",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:15e2b7a0f00ef3427133acd6e2af3078a621a869ab0bb2f670bd9ee4bc88e0ff",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

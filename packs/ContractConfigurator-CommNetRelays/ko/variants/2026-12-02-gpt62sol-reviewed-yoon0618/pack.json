@@ -1,0 +1,10 @@
+{
+  "keys_target": 73,
+  "keys_translated": 72,
+  "lang": "ko",
+  "mod_id": "ContractConfigurator-CommNetRelays",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:065f48eacc91d26e615de4e5685d6bad00bd2079b3f9c411b00a9feb502410ea",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

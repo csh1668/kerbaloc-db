@@ -1,0 +1,10 @@
+{
+  "keys_target": 26,
+  "keys_translated": 25,
+  "lang": "ko",
+  "mod_id": "DavonSupplyMod",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:bda0e22ba08ad5b7afa67867c555df863323dd00490fac18ba25c4a33df928e0",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

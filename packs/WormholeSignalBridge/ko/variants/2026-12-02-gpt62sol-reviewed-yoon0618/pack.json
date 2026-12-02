@@ -1,0 +1,10 @@
+{
+  "keys_target": 92,
+  "keys_translated": 92,
+  "lang": "ko",
+  "mod_id": "WormholeSignalBridge",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:9191fadf962090d3f5a95ac0136055981c7e783b6f81d7bbe20cd5fc4836428e",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,10 @@
+{
+  "keys_target": 306,
+  "keys_translated": 259,
+  "lang": "ko",
+  "mod_id": "NehemiahEngineeringOrbitalScience",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:700543b573ac146696036e6513b5dc2e09ac92da3f31d66b6f606ac200019504",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,10 @@
+{
+  "keys_target": 31,
+  "keys_translated": 29,
+  "lang": "ko",
+  "mod_id": "ExceptionDetectorEnhanced",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:23b9a8af0471efd84489525946a00653a1f65a5755440015a747ee31fbb91fc5",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

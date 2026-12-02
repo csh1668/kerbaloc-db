@@ -1,0 +1,10 @@
+{
+  "keys_target": 129,
+  "keys_translated": 113,
+  "lang": "ko",
+  "mod_id": "Snacks",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a8a7a05508d2d6b7d0a581945a315fd473cf63c11832d02ddf601f9e803000a6",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

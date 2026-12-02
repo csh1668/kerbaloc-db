@@ -1,0 +1,10 @@
+{
+  "keys_target": 29,
+  "keys_translated": 26,
+  "lang": "ko",
+  "mod_id": "PeriapsisMotors",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:0d3a333aa88a18ce90c8e13c7101f821fbebfe4e18b3a382130e9e4d994e73f3",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

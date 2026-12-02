@@ -1,0 +1,10 @@
+{
+  "keys_target": 37,
+  "keys_translated": 36,
+  "lang": "ko",
+  "mod_id": "Pteron",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:f9c233b46910b18ec482f3be0328d770335f121e717171aec850dbfe81f78550",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

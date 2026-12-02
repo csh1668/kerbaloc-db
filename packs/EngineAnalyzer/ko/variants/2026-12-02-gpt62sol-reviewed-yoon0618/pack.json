@@ -1,0 +1,10 @@
+{
+  "keys_target": 167,
+  "keys_translated": 144,
+  "lang": "ko",
+  "mod_id": "EngineAnalyzer",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:cd501dec5309a7ce57e5d8282fe6d7ab2fce064032044d2cc0c5eee70a06c8d7",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

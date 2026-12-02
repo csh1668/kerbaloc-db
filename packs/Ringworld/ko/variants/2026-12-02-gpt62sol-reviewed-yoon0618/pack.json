@@ -1,0 +1,10 @@
+{
+  "keys_target": 3,
+  "keys_translated": 3,
+  "lang": "ko",
+  "mod_id": "Ringworld",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:18f4a09559d3d46e88a2815e54e72d8a9070cf5751d0bacc9011a9f19a6fbde2",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,10 @@
+{
+  "keys_target": 144,
+  "keys_translated": 125,
+  "lang": "ko",
+  "mod_id": "RustyStarRockets",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a39e8cc9dd68f26c0e76d3f73c5473dbf45ae63379f47f4f48789d8da33ce50e",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

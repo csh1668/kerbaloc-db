@@ -1,0 +1,10 @@
+{
+  "keys_target": 74,
+  "keys_translated": 74,
+  "lang": "ko",
+  "mod_id": "KDEX",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:89715d86ce6c0e27d59d2d0c89bb2654096b04081405545d6e6e6dd167471a98",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}
