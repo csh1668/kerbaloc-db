@@ -1,0 +1,10 @@
+{
+  "keys_target": 206,
+  "keys_translated": 206,
+  "lang": "ko",
+  "mod_id": "BetterDunaSystem",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:07e25b9d6c71c274dbc9449fb73e4800ab6ed41278e22e6eb874294f90cb6ba7",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

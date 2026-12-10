@@ -1,0 +1,10 @@
+{
+  "keys_target": 348,
+  "keys_translated": 231,
+  "lang": "ko",
+  "mod_id": "local.Contares-RUS",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:72ab12222599d781ceead2e14e7faf35000907579055c1917a138f26a5e67fa7",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

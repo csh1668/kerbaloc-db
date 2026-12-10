@@ -1,0 +1,10 @@
+{
+  "keys_target": 239,
+  "keys_translated": 233,
+  "lang": "ko",
+  "mod_id": "BetterRocket",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:249b105167eb5d978bf81d0d3c6b117f350f8f1516e3890202fcc142e911b248",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

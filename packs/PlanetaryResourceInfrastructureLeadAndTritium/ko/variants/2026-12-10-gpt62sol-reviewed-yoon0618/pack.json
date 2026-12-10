@@ -1,0 +1,10 @@
+{
+  "keys_target": 39,
+  "keys_translated": 33,
+  "lang": "ko",
+  "mod_id": "PlanetaryResourceInfrastructureLeadAndTritium",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:acd185cee92f820b684bb9c8b86effd537b3776be2de530e5ad8e589e851f228",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}

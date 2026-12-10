@@ -1,0 +1,10 @@
+{
+  "keys_target": 5,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "JamesWebbForKerbal",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:467402d3c5e78e16efaadc1a03aed53184f875a9ce4d2246e6a1e17c74768872",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

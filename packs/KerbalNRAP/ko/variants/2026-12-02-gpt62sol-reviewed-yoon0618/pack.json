@@ -1,0 +1,10 @@
+{
+  "keys_target": 31,
+  "keys_translated": 27,
+  "lang": "ko",
+  "mod_id": "KerbalNRAP",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:19636cdb33032514ca746334ae8aea7b6f8c01576a12b97c2563bf35fd6d95ca",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

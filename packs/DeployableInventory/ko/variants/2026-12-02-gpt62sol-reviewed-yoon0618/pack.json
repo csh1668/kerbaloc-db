@@ -1,0 +1,10 @@
+{
+  "keys_target": 24,
+  "keys_translated": 23,
+  "lang": "ko",
+  "mod_id": "DeployableInventory",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:2b7d488b5148594c2583848b00f8e3d5966b4048a9e410a0e26503fdb0dfff6d",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

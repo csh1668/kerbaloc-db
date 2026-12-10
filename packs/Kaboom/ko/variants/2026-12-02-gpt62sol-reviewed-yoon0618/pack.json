@@ -1,0 +1,10 @@
+{
+  "keys_target": 26,
+  "keys_translated": 21,
+  "lang": "ko",
+  "mod_id": "Kaboom",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:dfcdf50f7af6e5ff4b3801a8766057126fdb3b6c7fb7e1ee18953ccb07563721",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

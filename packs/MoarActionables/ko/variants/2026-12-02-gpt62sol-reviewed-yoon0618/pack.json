@@ -1,0 +1,10 @@
+{
+  "keys_target": 3,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "MoarActionables",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:71c470cb3668eba549318194d124bdb50264e48bbfa20fa434d34c220094ab0f",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

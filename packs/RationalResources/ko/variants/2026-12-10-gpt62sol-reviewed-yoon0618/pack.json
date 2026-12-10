@@ -1,0 +1,10 @@
+{
+  "keys_target": 69,
+  "keys_translated": 69,
+  "lang": "ko",
+  "mod_id": "RationalResources",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a9b6b41a32db1d236ea376850890a1364b3126683b99b8c47702bb7e20daf7d1",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}

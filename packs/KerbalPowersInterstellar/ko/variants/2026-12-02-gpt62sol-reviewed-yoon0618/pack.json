@@ -1,0 +1,10 @@
+{
+  "keys_target": 12,
+  "keys_translated": 12,
+  "lang": "ko",
+  "mod_id": "KerbalPowersInterstellar",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b17d19e1b783fc5d532340950f3c7c3d5805a73a919da7f34df0ef49b490f0b1",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

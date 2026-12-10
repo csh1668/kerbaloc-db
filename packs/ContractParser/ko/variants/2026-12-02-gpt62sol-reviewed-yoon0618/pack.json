@@ -1,0 +1,10 @@
+{
+  "keys_target": 3,
+  "keys_translated": 3,
+  "lang": "ko",
+  "mod_id": "ContractParser",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:46ab90c41f2c5fb01e23d91c8e6d20cd49eb9914cf8a22f5f36885e03b28a938",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

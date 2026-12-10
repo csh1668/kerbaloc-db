@@ -1,0 +1,10 @@
+{
+  "keys_target": 64,
+  "keys_translated": 64,
+  "lang": "ko",
+  "mod_id": "ScienceAlert",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:99d0b2bd424f6da9ca128c356e0a9d6f33ad0fd274d4f6ada4e3727755126694",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

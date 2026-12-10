@@ -1,0 +1,10 @@
+{
+  "keys_target": 3,
+  "keys_translated": 3,
+  "lang": "ko",
+  "mod_id": "RealChute",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:be144e6496187b248d8082d31783c2d2c1358638d70dcbe4ae3163d39b7ee687",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

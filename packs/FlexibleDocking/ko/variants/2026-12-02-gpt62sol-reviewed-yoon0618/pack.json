@@ -1,0 +1,10 @@
+{
+  "keys_target": 24,
+  "keys_translated": 23,
+  "lang": "ko",
+  "mod_id": "FlexibleDocking",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:799bb10dd7f0c11c8fa5500e294b3a39f718d5aa7073acacd42ad05400bd930e",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

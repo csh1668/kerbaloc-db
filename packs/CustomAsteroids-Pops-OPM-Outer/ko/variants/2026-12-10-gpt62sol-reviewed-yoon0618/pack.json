@@ -1,0 +1,10 @@
+{
+  "keys_target": 7,
+  "keys_translated": 7,
+  "lang": "ko",
+  "mod_id": "CustomAsteroids-Pops-OPM-Outer",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:56d8b110cf0590c52f345b8186edea43a9ad9f1fe6eac49567ef4d17178daa3c",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,10 @@
+{
+  "keys_target": 195,
+  "keys_translated": 186,
+  "lang": "ko",
+  "mod_id": "AdvancedFlyByWire",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:53dca824e1227f39d119d8085190221f26da0ab6ea91602b334fe4192a189d4c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

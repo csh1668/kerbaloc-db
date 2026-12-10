@@ -1,0 +1,10 @@
+{
+  "keys_target": 38,
+  "keys_translated": 38,
+  "lang": "ko",
+  "mod_id": "bmajusInnerMinmus",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:eddc9501bb8a6663171e213bd6d7c5660588a53d5720a8de214253dd5d30d0d2",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

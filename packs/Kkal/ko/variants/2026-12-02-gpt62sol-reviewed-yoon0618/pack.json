@@ -1,0 +1,10 @@
+{
+  "keys_target": 12,
+  "keys_translated": 12,
+  "lang": "ko",
+  "mod_id": "Kkal",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b00b1d2706090c8cf7472248b78b0e7b33a6233a77c75f195a30fa866b3499a5",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

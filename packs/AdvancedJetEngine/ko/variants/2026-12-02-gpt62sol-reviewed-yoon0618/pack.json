@@ -1,0 +1,10 @@
+{
+  "keys_target": 221,
+  "keys_translated": 207,
+  "lang": "ko",
+  "mod_id": "AdvancedJetEngine",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:d4b5f6eb0ae22352b6f0e7fed9634b936231d2922bcde2b44d6b9606bc609352",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

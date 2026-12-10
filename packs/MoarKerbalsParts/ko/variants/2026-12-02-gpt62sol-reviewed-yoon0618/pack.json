@@ -1,0 +1,10 @@
+{
+  "keys_target": 22,
+  "keys_translated": 22,
+  "lang": "ko",
+  "mod_id": "MoarKerbalsParts",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:01efdacbf08929ed922f84ded0d88c8bc8a1268fbb2d1da8ceb491ab88b647f3",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

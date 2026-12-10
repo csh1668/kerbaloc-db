@@ -1,0 +1,10 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "EvolvingWorlds",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:51050fc062462aca63bbbd99fd64aea240385b5e1ede050a1ee857a76d0b9775",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

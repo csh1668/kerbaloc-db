@@ -1,0 +1,10 @@
+{
+  "keys_target": 24,
+  "keys_translated": 24,
+  "lang": "ko",
+  "mod_id": "KerbalInfinity",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4662e6a8daf40df191c120a344836d5f7a01bc9e426c1c480675e2e302940a09",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

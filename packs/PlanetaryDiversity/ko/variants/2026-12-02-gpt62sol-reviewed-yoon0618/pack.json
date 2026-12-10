@@ -1,0 +1,10 @@
+{
+  "keys_target": 10,
+  "keys_translated": 10,
+  "lang": "ko",
+  "mod_id": "PlanetaryDiversity",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:cb3c3825d90b2981e2dce5424eddcac929d87ab3a971754314a1637262b6765e",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

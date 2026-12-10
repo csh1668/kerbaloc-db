@@ -1,0 +1,10 @@
+{
+  "keys_target": 380,
+  "keys_translated": 247,
+  "lang": "ko",
+  "mod_id": "Achievements",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:aefe8581ec1f772cef5a4e8a9f8cf9f1506fb0c1d51245c00cb1f09198105622",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

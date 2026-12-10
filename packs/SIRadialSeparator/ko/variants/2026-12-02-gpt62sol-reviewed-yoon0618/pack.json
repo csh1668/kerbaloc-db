@@ -1,0 +1,10 @@
+{
+  "keys_target": 3,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "SIRadialSeparator",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:9d9943bf3f09447f382699ffbc15e7c4ccb08369c1e2dbd612be15d1be63fc3b",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

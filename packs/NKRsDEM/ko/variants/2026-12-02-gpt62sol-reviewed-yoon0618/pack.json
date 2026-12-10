@@ -1,0 +1,10 @@
+{
+  "keys_target": 7,
+  "keys_translated": 7,
+  "lang": "ko",
+  "mod_id": "NKRsDEM",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:8a505eb4c5d8f73f3278fe3042c6d065bd5f219eb35771068cbecef61a8973e5",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

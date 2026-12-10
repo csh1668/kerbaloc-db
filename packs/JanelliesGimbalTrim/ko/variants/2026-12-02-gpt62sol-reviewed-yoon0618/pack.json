@@ -1,0 +1,10 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "JanelliesGimbalTrim",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:37a243329fea6c3a73bf5b67d66df48d6a215937b158fe3bf4a16ab5e2478edd",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}
