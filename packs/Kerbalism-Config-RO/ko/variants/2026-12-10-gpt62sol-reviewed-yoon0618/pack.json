@@ -1,0 +1,10 @@
+{
+  "keys_target": 114,
+  "keys_translated": 106,
+  "lang": "ko",
+  "mod_id": "Kerbalism-Config-RO",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:5e2f4083f2beb9cd45b528a79c18830b86217469acae5381789909bd5d1dc1ff",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}
