@@ -1,0 +1,10 @@
+{
+  "keys_target": 273,
+  "keys_translated": 273,
+  "lang": "ko",
+  "mod_id": "KIS",
+  "model": "gemini-3.1-flash-lite",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:60836fded7f7ad5f2c792146f2ab5e3e80f59d3c3df3085cea5f7ca21fd9c339",
+  "variant_id": "2026-12-06-gemini31flashlite-anon"
+}
