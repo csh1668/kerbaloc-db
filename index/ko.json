@@ -4897,6 +4897,31 @@
       ]
     },
     {
+      "modId": "KIS",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "437829d35685420dc05be0a1a977bcc45dff29de700bbeca198c13c938a3f175",
+              "sizeB": 23645
+            },
+            {
+              "path": "pack.json",
+              "sha256": "6aa94dab81a325fad765917945f7b619f1e63f2cf1e6dc6a9e709df4a70da9fc",
+              "sizeB": 299
+            }
+          ],
+          "keysTarget": 273,
+          "keysTranslated": 273,
+          "model": "gemini-3.1-flash-lite",
+          "path": "packs/KIS/ko/variants/2026-12-06-gemini31flashlite-anon/",
+          "srcSha256": "v1:sha256:60836fded7f7ad5f2c792146f2ab5e3e80f59d3c3df3085cea5f7ca21fd9c339",
+          "variantId": "2026-12-06-gemini31flashlite-anon"
+        }
+      ]
+    },
+    {
       "modId": "KIUChineseDeepspaceExplorationPack",
       "variants": [
         {
@@ -10858,6 +10883,31 @@
           "path": "packs/ShipManifest/ko/variants/2026-10-31-claudeopus55-anon/",
           "srcSha256": "v1:sha256:01d5900730b100f75f5cb20e7c57cc10e7e864371009b3b2894ed53b9d0b97c4",
           "variantId": "2026-10-31-claudeopus55-anon"
+        }
+      ]
+    },
+    {
+      "modId": "ShuttleLiftingBodyCormorantAeronology",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "4b638e0984dba6bf41cb46857a84060963183e48ee92722dee7ab356e207badf",
+              "sizeB": 4822
+            },
+            {
+              "path": "pack.json",
+              "sha256": "b1ddee37f75dc38d25d69a2f9bed23412f747fa1217bd26f00342dc26a1ec703",
+              "sizeB": 331
+            }
+          ],
+          "keysTarget": 59,
+          "keysTranslated": 59,
+          "model": "gemini-3.1-flash-lite",
+          "path": "packs/ShuttleLiftingBodyCormorantAeronology/ko/variants/2026-12-06-gemini31flashlite-anon/",
+          "srcSha256": "v1:sha256:1e8ac79ff722174310f9cf570d694d207bfec8e55b42ecb92e5f083ff270d2e0",
+          "variantId": "2026-12-06-gemini31flashlite-anon"
         }
       ]
     },
