@@ -1,0 +1,10 @@
+{
+  "keys_target": 4,
+  "keys_translated": 3,
+  "lang": "ko",
+  "mod_id": "MkerbIncOxidizerTank",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:91ca9a08944e793d1c51ae29e464afe3a728513bc3a1abe1cd429e2f34486ac3",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

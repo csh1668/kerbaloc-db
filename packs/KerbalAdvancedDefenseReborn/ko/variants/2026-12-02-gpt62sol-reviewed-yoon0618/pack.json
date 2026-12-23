@@ -1,0 +1,10 @@
+{
+  "keys_target": 301,
+  "keys_translated": 298,
+  "lang": "ko",
+  "mod_id": "KerbalAdvancedDefenseReborn",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:3d366134b9cec7e48cc44064cf3bfeec0dff66e117e4a93a8ddeca398ad9685c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

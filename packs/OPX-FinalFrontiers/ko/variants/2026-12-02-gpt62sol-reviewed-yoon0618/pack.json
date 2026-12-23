@@ -1,0 +1,10 @@
+{
+  "keys_target": 154,
+  "keys_translated": 152,
+  "lang": "ko",
+  "mod_id": "OPX-FinalFrontiers",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:122ba054991584cf1eb580bf9d645951d14126cab18f3d0a5a0f0fa8a48c465b",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

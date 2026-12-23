@@ -1,0 +1,10 @@
+{
+  "keys_target": 52,
+  "keys_translated": 47,
+  "lang": "ko",
+  "mod_id": "RoverPack",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:6572a3473dc8f0f16ba29a24002355ec36f57b9c31c7a112bd2c3e2002189c65",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

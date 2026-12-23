@@ -1,0 +1,10 @@
+{
+  "keys_target": 44,
+  "keys_translated": 44,
+  "lang": "ko",
+  "mod_id": "SENTRY",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:b0ac0265a34c0389eb0b10f7eecdbe3c25be689e3ef61bb91f4a809d4e10cda0",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

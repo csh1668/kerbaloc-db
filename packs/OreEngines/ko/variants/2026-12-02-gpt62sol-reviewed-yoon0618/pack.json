@@ -1,0 +1,10 @@
+{
+  "keys_target": 10,
+  "keys_translated": 10,
+  "lang": "ko",
+  "mod_id": "OreEngines",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e84cec33d6fc4714d0f306727f9ef5f9a7557075e86882dfce2ae6e3ca6f5613",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

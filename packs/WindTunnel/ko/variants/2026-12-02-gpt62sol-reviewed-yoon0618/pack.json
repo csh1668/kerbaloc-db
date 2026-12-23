@@ -1,0 +1,10 @@
+{
+  "keys_target": 213,
+  "keys_translated": 188,
+  "lang": "ko",
+  "mod_id": "WindTunnel",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:3075b8175653f645ef7360073526d391bede3ba5a745b4fe775ba30435f64df9",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,10 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "WaterLaunchSites",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:074ac7132bbc42eb93017a0b30d3b66250c3cc39c49ec18bd0e86b5e81cb5d5c",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

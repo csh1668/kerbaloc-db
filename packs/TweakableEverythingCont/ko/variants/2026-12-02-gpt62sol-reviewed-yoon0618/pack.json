@@ -1,0 +1,10 @@
+{
+  "keys_target": 28,
+  "keys_translated": 28,
+  "lang": "ko",
+  "mod_id": "TweakableEverythingCont",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:0406e50e3da5653f1f94e613f2b495290bdc0a86c3a512220b4d33bf19aa3e37",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

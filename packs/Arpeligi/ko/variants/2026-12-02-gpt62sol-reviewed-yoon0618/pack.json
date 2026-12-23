@@ -1,0 +1,10 @@
+{
+  "keys_target": 19,
+  "keys_translated": 19,
+  "lang": "ko",
+  "mod_id": "Arpeligi",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:51ea56fffc623d1060932b2003ed78a2675058d9e29a20c722232316137884e7",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

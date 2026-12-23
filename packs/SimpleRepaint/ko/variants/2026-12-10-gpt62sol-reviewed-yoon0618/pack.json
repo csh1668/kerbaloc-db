@@ -1,0 +1,10 @@
+{
+  "keys_target": 23,
+  "keys_translated": 23,
+  "lang": "ko",
+  "mod_id": "SimpleRepaint",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:9ac60a353f6db57dea906a35a9ce9d53e8bba5946bdc89dca2b38f5040053a0f",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}

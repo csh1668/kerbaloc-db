@@ -1,0 +1,10 @@
+{
+  "keys_target": 12,
+  "keys_translated": 11,
+  "lang": "ko",
+  "mod_id": "Kerbalism-SystemHeat",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:d9b07120a2975747087af79077da0c7904a912b2ea2962247d4a9775812d7b83",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}

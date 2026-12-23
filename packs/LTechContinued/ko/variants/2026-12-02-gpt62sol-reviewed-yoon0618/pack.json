@@ -1,0 +1,10 @@
+{
+  "keys_target": 318,
+  "keys_translated": 311,
+  "lang": "ko",
+  "mod_id": "LTechContinued",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:13cd60db8605847109995b333aebc184b0aad29b0e244163e82b534f85482fa6",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,10 @@
+{
+  "keys_target": 57,
+  "keys_translated": 57,
+  "lang": "ko",
+  "mod_id": "UnmanagedAngerResources",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:fb4b146d21b501cc136b4d3098ac95cccef19bbf0c2ecc5f885ac4e1f6812441",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}

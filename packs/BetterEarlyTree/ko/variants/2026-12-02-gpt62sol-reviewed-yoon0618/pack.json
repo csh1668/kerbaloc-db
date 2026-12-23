@@ -1,0 +1,10 @@
+{
+  "keys_target": 9,
+  "keys_translated": 9,
+  "lang": "ko",
+  "mod_id": "BetterEarlyTree",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:18dd7bafc42e424ab6bcb32a0cc3156c674213b75126292e3e8ea1f362dd5271",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

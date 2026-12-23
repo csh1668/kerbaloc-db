@@ -1,0 +1,10 @@
+{
+  "keys_target": 1282,
+  "keys_translated": 1278,
+  "lang": "ko",
+  "mod_id": "OtherWorlds",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:cfb01ffab34b3c8ec96b93a66432513b3db7abf5d952794cfe057c62d286e8f3",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

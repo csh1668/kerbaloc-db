@@ -1,0 +1,10 @@
+{
+  "keys_target": 28,
+  "keys_translated": 22,
+  "lang": "ko",
+  "mod_id": "TimeForScience",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:0beb0b4e80fc1a5ab24203797c44e64bf67fefe8704a01f54dccdbf1f1cabfc5",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

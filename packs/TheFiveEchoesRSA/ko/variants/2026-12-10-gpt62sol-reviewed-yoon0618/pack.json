@@ -1,0 +1,10 @@
+{
+  "keys_target": 8,
+  "keys_translated": 8,
+  "lang": "ko",
+  "mod_id": "TheFiveEchoesRSA",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:6f805a356c54a0b4534b1760e9b8461b0f34074a2bd93916e2a4d3f3858a5eb7",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}

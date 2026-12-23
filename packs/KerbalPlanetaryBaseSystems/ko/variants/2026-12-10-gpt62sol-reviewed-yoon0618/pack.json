@@ -1,0 +1,10 @@
+{
+  "keys_target": 726,
+  "keys_translated": 640,
+  "lang": "ko",
+  "mod_id": "KerbalPlanetaryBaseSystems",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:42c4c8703fa2b07cc0e0d0434a14e2eddb9e886ad5731ce80ab20666ef8d9910",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}

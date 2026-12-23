@@ -1,0 +1,10 @@
+{
+  "keys_target": 803,
+  "keys_translated": 596,
+  "lang": "ko",
+  "mod_id": "SXTContinued",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:fc883cf172939b1414c2c5d55d79b307dc8a1240bd6a710759f11e84b5682a1e",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

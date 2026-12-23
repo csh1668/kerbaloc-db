@@ -1,0 +1,10 @@
+{
+  "keys_target": 8,
+  "keys_translated": 8,
+  "lang": "ko",
+  "mod_id": "PortraitStats",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:202cc575f6548af85660f5a432e773ef5e66694b71c3aab1184a7c46a1f2b6e7",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

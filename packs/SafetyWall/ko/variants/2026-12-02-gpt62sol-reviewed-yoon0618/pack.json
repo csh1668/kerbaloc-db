@@ -1,0 +1,10 @@
+{
+  "keys_target": 8,
+  "keys_translated": 8,
+  "lang": "ko",
+  "mod_id": "SafetyWall",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:1eb1187eb75529d4536ac83eb29ffbf23df28853c525c1e9f4055de924566302",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

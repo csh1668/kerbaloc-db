@@ -1,0 +1,10 @@
+{
+  "keys_target": 121,
+  "keys_translated": 119,
+  "lang": "ko",
+  "mod_id": "AviatorArsenal",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:9330eeffc4a1b73bdf74f03f8d5e143be395d414f73da44076fdd19b1f1f5f2f",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

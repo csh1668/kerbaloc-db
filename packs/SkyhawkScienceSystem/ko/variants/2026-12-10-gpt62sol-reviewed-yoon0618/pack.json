@@ -1,0 +1,10 @@
+{
+  "keys_target": 458,
+  "keys_translated": 456,
+  "lang": "ko",
+  "mod_id": "SkyhawkScienceSystem",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:7bfe4e07306240cb45268a903632c803d2f555a24c8ef5f1b3196a846e143b66",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}

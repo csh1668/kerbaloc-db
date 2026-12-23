@@ -1,0 +1,10 @@
+{
+  "keys_target": 88,
+  "keys_translated": 85,
+  "lang": "ko",
+  "mod_id": "KerbalWeatherProject",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:1d2dfa311d1e0e111fb4122cc3593c686db74ade4a394369cb818ce0ebbabc40",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

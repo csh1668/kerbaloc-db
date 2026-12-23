@@ -1,0 +1,10 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "AdjustableModPanel",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:f6080a9c68d315744a60bec5888f2c488d4a763a76f08faa19992ae1f32ff205",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

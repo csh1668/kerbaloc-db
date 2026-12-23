@@ -1,0 +1,10 @@
+{
+  "keys_target": 131,
+  "keys_translated": 127,
+  "lang": "ko",
+  "mod_id": "OrbitalPayloadCalculator",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:2c7cc356f1a060aaa7656165bb4c710f31af907a043feeafee009ac2f0e83ffc",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

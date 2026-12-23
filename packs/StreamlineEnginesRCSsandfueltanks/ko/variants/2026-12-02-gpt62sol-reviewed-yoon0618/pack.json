@@ -1,0 +1,10 @@
+{
+  "keys_target": 162,
+  "keys_translated": 162,
+  "lang": "ko",
+  "mod_id": "StreamlineEnginesRCSsandfueltanks",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:aac0889cd77ae55304c8ff5ccb822a358342dcbf5437ac7f9661d81875007d3a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

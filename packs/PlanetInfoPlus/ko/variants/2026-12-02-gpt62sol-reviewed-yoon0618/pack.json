@@ -1,0 +1,10 @@
+{
+  "keys_target": 33,
+  "keys_translated": 29,
+  "lang": "ko",
+  "mod_id": "PlanetInfoPlus",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:cd7a59c8e1e0fe48607da4e6a27f0c73f96707db40d16c02725692c412a7a0cd",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

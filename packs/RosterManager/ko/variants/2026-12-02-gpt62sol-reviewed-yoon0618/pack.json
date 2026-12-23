@@ -1,0 +1,10 @@
+{
+  "keys_target": 153,
+  "keys_translated": 153,
+  "lang": "ko",
+  "mod_id": "RosterManager",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:088940798633c893ad0808b99c6e40353cf231dbd3d7950708ce0779022958cb",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

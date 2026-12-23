@@ -1,0 +1,10 @@
+{
+  "keys_target": 164,
+  "keys_translated": 152,
+  "lang": "ko",
+  "mod_id": "StateFundingContinued",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c629c47556e7e1ee9e7242359863fef0ed1dd7990c70f8eb91eef8761b935722",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

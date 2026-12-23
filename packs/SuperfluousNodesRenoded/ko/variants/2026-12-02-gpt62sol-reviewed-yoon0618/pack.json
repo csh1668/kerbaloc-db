@@ -1,0 +1,10 @@
+{
+  "keys_target": 76,
+  "keys_translated": 76,
+  "lang": "ko",
+  "mod_id": "SuperfluousNodesRenoded",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a93dfc0ea74935bab61932a67ad2241df6ab4b1a9835995a9ac0d2d5fcfbed47",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

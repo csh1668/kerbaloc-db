@@ -1,0 +1,10 @@
+{
+  "keys_target": 177,
+  "keys_translated": 176,
+  "lang": "ko",
+  "mod_id": "LazySpawner",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e4e730ad09db153a4b99815bf806f96aa7c11018ac37e2a0331b4a703d02e744",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

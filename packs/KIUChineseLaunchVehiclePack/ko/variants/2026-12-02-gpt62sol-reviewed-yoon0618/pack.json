@@ -1,0 +1,10 @@
+{
+  "keys_target": 454,
+  "keys_translated": 453,
+  "lang": "ko",
+  "mod_id": "KIUChineseLaunchVehiclePack",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c2a298bcb7df157e6f19680228411f146e6200be3d3854d3bd7cd8bfc50578b3",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,10 @@
+{
+  "keys_target": 26,
+  "keys_translated": 25,
+  "lang": "ko",
+  "mod_id": "Biomatic",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:7d2716a5885156c54ec7b1d5900759a7374f07fc7eb7336de2494a9e67997b44",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

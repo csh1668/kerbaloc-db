@@ -1,0 +1,10 @@
+{
+  "keys_target": 13,
+  "keys_translated": 13,
+  "lang": "ko",
+  "mod_id": "Kerbalism-FarFutureTechnologies",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:e8cf512c3c717c7f477e8795d7cb9e1366112993bdec7aad9f22ef1d7978b46a",
+  "variant_id": "2026-12-10-gpt62sol-reviewed-yoon0618"
+}

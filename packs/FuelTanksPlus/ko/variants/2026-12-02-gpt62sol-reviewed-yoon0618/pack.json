@@ -1,0 +1,10 @@
+{
+  "keys_target": 162,
+  "keys_translated": 160,
+  "lang": "ko",
+  "mod_id": "FuelTanksPlus",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:2c73969a4d256adfbc9dc7a4e48590655739c9a4a1847b9b7ffaae8fe7b69217",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

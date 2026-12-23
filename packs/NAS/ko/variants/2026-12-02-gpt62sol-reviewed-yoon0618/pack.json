@@ -1,0 +1,10 @@
+{
+  "keys_target": 149,
+  "keys_translated": 145,
+  "lang": "ko",
+  "mod_id": "NAS",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4d6ce5051a7ae3c5f0784a20976d74681b4ee0823ffb9065f12bea45a983d467",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

@@ -1,0 +1,10 @@
+{
+  "keys_target": 43,
+  "keys_translated": 42,
+  "lang": "ko",
+  "mod_id": "Fuji",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:7a5989271e7ef3df3879cdfda09cb06c08fe8f097826ec50d2bd439ba0338eb9",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

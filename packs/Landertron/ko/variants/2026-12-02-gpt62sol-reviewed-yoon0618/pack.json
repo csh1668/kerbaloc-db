@@ -1,0 +1,10 @@
+{
+  "keys_target": 30,
+  "keys_translated": 28,
+  "lang": "ko",
+  "mod_id": "Landertron",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:d0c9fbfce32432f6f53e976deb2bb1710f68b058cdfd11f3e3a729acd2b7985b",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

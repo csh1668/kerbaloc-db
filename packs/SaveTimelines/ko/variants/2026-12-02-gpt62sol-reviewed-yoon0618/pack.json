@@ -1,0 +1,10 @@
+{
+  "keys_target": 2,
+  "keys_translated": 2,
+  "lang": "ko",
+  "mod_id": "SaveTimelines",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:d2bb526ec784a522c9e972d6faf3cfd737ca6f289be3e266e5faaf90e5de259a",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

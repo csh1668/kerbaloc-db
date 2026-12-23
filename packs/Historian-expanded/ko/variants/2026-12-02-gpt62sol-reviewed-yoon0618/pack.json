@@ -1,0 +1,10 @@
+{
+  "keys_target": 23,
+  "keys_translated": 23,
+  "lang": "ko",
+  "mod_id": "Historian-expanded",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:7a2d0cea6506402f3e266e2fc76f74670a2af263056abe7769e6376c5bff6366",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

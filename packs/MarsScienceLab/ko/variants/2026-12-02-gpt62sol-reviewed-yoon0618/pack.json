@@ -1,0 +1,10 @@
+{
+  "keys_target": 442,
+  "keys_translated": 428,
+  "lang": "ko",
+  "mod_id": "MarsScienceLab",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:868fcae03a3808213f828bcd8833601a601ba09f74b1a73ab9a531a4e2a22ec3",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

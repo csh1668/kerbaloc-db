@@ -1,0 +1,10 @@
+{
+  "keys_target": 11,
+  "keys_translated": 10,
+  "lang": "ko",
+  "mod_id": "BoringCrewServices",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:24e7c25a7681f817c15c17220191fb0fcb79ef3ef1e916a76567918a4fac98f0",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}

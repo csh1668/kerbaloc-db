@@ -1,0 +1,10 @@
+{
+  "keys_target": 39,
+  "keys_translated": 39,
+  "lang": "ko",
+  "mod_id": "KerbalChecklists",
+  "model": "gpt-6.2-sol",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4cf4f2b1a1a0a85494f3fcf7f2b257d4119851dfa1f9953d55270dcf550b7131",
+  "variant_id": "2026-12-02-gpt62sol-reviewed-yoon0618"
+}
