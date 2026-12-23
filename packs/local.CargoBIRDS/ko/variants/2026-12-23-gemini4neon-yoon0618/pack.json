@@ -1,0 +1,10 @@
+{
+  "keys_target": 12,
+  "keys_translated": 12,
+  "lang": "ko",
+  "mod_id": "local.CargoBIRDS",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:274697a89e7a04175747e0ad62253707cbee0493b25719a7b0e59cce6031b6b0",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

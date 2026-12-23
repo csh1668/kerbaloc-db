@@ -1,0 +1,10 @@
+{
+  "keys_target": 3,
+  "keys_translated": 3,
+  "lang": "ko",
+  "mod_id": "local.InflatablePicoPorts",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:39e8912a52e4ec36c95412aea55720a9291afbccb46d8b132f0ee9b99c695cf1",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

@@ -1,0 +1,10 @@
+{
+  "keys_target": 7,
+  "keys_translated": 5,
+  "lang": "ko",
+  "mod_id": "local.EternoRest2000",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:9685a8222c243abf77f96db532e283b69c886d99eb1a75b2042b570e8e352398",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

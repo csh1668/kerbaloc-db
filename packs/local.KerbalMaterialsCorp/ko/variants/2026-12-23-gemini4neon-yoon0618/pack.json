@@ -1,0 +1,10 @@
+{
+  "keys_target": 6,
+  "keys_translated": 6,
+  "lang": "ko",
+  "mod_id": "local.KerbalMaterialsCorp",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:65ebeaf6a2f091df0629ddbe319bc9f330da4a64f4850360f89a792c9f297050",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

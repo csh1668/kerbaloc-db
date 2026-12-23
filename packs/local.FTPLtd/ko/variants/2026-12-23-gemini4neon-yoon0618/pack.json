@@ -1,0 +1,10 @@
+{
+  "keys_target": 43,
+  "keys_translated": 39,
+  "lang": "ko",
+  "mod_id": "local.FTPLtd",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a187e206075ec8dd65da0d1b8d283b1eb95f267b5513aac069620f49c5deb5f4",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

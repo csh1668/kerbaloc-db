@@ -1,0 +1,10 @@
+{
+  "keys_target": 20,
+  "keys_translated": 20,
+  "lang": "ko",
+  "mod_id": "QuickExit",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:6bd37adaea4f8ee8743946d2d3f8c857d2dfac90c5d084288c3ce4ed5b417d81",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}
