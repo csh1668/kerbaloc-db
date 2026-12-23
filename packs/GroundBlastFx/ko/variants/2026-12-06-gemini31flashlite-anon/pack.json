@@ -1,0 +1,10 @@
+{
+  "keys_target": 25,
+  "keys_translated": 25,
+  "lang": "ko",
+  "mod_id": "GroundBlastFx",
+  "model": "gemini-3.1-flash-lite",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:49a3050245d7a2316a4e0c9792f970d259b912701686206ba38dab27ccfbf688",
+  "variant_id": "2026-12-06-gemini31flashlite-anon"
+}
