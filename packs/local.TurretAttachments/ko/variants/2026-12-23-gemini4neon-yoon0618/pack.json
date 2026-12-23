@@ -1,0 +1,10 @@
+{
+  "keys_target": 22,
+  "keys_translated": 22,
+  "lang": "ko",
+  "mod_id": "local.TurretAttachments",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:0ed63e06b8bf874b429e37963713a6048da17383b4ee056445bc15fd46df59c0",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

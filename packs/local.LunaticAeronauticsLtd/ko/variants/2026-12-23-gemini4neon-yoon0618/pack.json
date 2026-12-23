@@ -1,0 +1,10 @@
+{
+  "keys_target": 10,
+  "keys_translated": 10,
+  "lang": "ko",
+  "mod_id": "local.LunaticAeronauticsLtd",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:955647871505373cc8bd6bdd360f67abe6697c47554544065e4502ad083355ed",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

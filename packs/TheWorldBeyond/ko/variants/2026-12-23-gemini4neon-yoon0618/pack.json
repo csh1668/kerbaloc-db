@@ -1,0 +1,10 @@
+{
+  "keys_target": 915,
+  "keys_translated": 913,
+  "lang": "ko",
+  "mod_id": "TheWorldBeyond",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:a02700350fd4104887be76e849f35793baea96ee0bfcb7f5039e63f3c43ddd10",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

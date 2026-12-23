@@ -1,0 +1,10 @@
+{
+  "keys_target": 40,
+  "keys_translated": 40,
+  "lang": "ko",
+  "mod_id": "local.NukesTinyGirders",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:4559e0482432036e6ce353ff39649a8e2fd2e7d39f976e276491f01315471a79",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

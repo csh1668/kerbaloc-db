@@ -1,0 +1,10 @@
+{
+  "keys_target": 15,
+  "keys_translated": 13,
+  "lang": "ko",
+  "mod_id": "local.RoverAntiGravitySystem",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:726a0e6e9fa5edff0bf6ed17f423701fba7fb9d4112585fe46b7ce9c53f8d59b",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}
