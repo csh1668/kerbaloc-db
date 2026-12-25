@@ -1,0 +1,10 @@
+{
+  "keys_target": 192,
+  "keys_translated": 190,
+  "lang": "ko",
+  "mod_id": "RefurbishedArmory",
+  "model": "haiku",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:50826bba38caecbf272a11198fd2d61f277b6161f39acd880e9a99057380cef6",
+  "variant_id": "2026-12-25-haiku-hoxyyoxy"
+}
