@@ -992,6 +992,56 @@
       ]
     },
     {
+      "modId": "BDArmoryExtended",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "cb5752829be01bdea3272686c29dba0b3620bbb7559e6e4bb16231c8d7cfc667",
+              "sizeB": 38714
+            },
+            {
+              "path": "pack.json",
+              "sha256": "5f92ce4f3291e2e102b19e39f8d1278611c75d22aa9307b051963c279edb285f",
+              "sizeB": 288
+            }
+          ],
+          "keysTarget": 304,
+          "keysTranslated": 304,
+          "model": "haiku",
+          "path": "packs/BDArmoryExtended/ko/variants/2026-12-25-haiku-hoxyyoxy/",
+          "srcSha256": "v1:sha256:612543e80ae8c3917cf91b65930a5e53338039e24429536421dfd9c63983cccb",
+          "variantId": "2026-12-25-haiku-hoxyyoxy"
+        }
+      ]
+    },
+    {
+      "modId": "BKWeaponsPack",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "6610122ec10c35ba76b47907be6838f347befbea95b1aeca5f9be56a8f822d37",
+              "sizeB": 1167
+            },
+            {
+              "path": "pack.json",
+              "sha256": "800f8afb25d00ce04b7d6121c79617ca0f52aa4348992af4f18b0d26c1ec9bd0",
+              "sizeB": 283
+            }
+          ],
+          "keysTarget": 16,
+          "keysTranslated": 16,
+          "model": "haiku",
+          "path": "packs/BKWeaponsPack/ko/variants/2026-12-25-haiku-hoxyyoxy/",
+          "srcSha256": "v1:sha256:1c2e45a0a12cfb3ef43aecf840443c81ba539c45687f81332551c1279bb2128a",
+          "variantId": "2026-12-25-haiku-hoxyyoxy"
+        }
+      ]
+    },
+    {
       "modId": "BackgroundResourceProcessing",
       "variants": [
         {
@@ -9422,6 +9472,31 @@
       ]
     },
     {
+      "modId": "QuickExit",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "a9bd940558e1d4cda70c3d9f8fff25c4a47b65029281249987c2475c6c6d3d9b",
+              "sizeB": 1133
+            },
+            {
+              "path": "pack.json",
+              "sha256": "510d915e807c3123a3616b5626af1314bbe525c1eb1de35f5986c5b80a2b0fff",
+              "sizeB": 298
+            }
+          ],
+          "keysTarget": 20,
+          "keysTranslated": 20,
+          "model": "gemini-4-neon-high",
+          "path": "packs/QuickExit/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:6bd37adaea4f8ee8743946d2d3f8c857d2dfac90c5d084288c3ce4ed5b417d81",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
       "modId": "QuickGoTo",
       "variants": [
         {
@@ -10093,6 +10168,31 @@
           "path": "packs/RealTPS/ko/variants/2026-12-02-gpt62sol-reviewed-yoon0618/",
           "srcSha256": "v1:sha256:34689d35fd31f493d879050ee70cf3a990eda467f29dd7566bb47d8e6aca674a",
           "variantId": "2026-12-02-gpt62sol-reviewed-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "RefurbishedArmory",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "953cf1ae48a928e17bf1ca0fc0575e7615c45e3fc579d8bb54ad307875e8eebe",
+              "sizeB": 16488
+            },
+            {
+              "path": "pack.json",
+              "sha256": "a9d7186d3c481e11bdca69d537c2381f86b13ce35a4f2f1ba5ed74efd9f8c6eb",
+              "sizeB": 289
+            }
+          ],
+          "keysTarget": 192,
+          "keysTranslated": 190,
+          "model": "haiku",
+          "path": "packs/RefurbishedArmory/ko/variants/2026-12-25-haiku-hoxyyoxy/",
+          "srcSha256": "v1:sha256:50826bba38caecbf272a11198fd2d61f277b6161f39acd880e9a99057380cef6",
+          "variantId": "2026-12-25-haiku-hoxyyoxy"
         }
       ]
     },
@@ -11347,6 +11447,31 @@
       ]
     },
     {
+      "modId": "SpaceDustUnbound",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "30348abea6aedced448152958ab828c42e85945e049216d9a1eee2a851e79ccb",
+              "sizeB": 1813
+            },
+            {
+              "path": "pack.json",
+              "sha256": "0e1be69208f3fe47ae11a0567501e1b623f15e1b4760cb76b604fdae45e2d0a9",
+              "sizeB": 305
+            }
+          ],
+          "keysTarget": 20,
+          "keysTranslated": 14,
+          "model": "gemini-4-neon-high",
+          "path": "packs/SpaceDustUnbound/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:50ec88459e940e30f8f4bcfa37e6df85a77edbbb4a985f90a39d6e72335acdd5",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
       "modId": "SpaceProbesSharp",
       "variants": [
         {
@@ -11368,6 +11493,31 @@
           "path": "packs/SpaceProbesSharp/ko/variants/2026-12-02-gpt62sol-reviewed-yoon0618/",
           "srcSha256": "v1:sha256:d60c90f8e4d5995aa3f363c0023075fef6bffef5c01d4befc03d001fbf75a222",
           "variantId": "2026-12-02-gpt62sol-reviewed-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "SpaceSalvageContracts",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "289f3f27fbf6116690f7b1a9ad0bb87471eead3d39e01bf70e68a15351c8a854",
+              "sizeB": 2534
+            },
+            {
+              "path": "pack.json",
+              "sha256": "dfdc2908b7b9f40ca8dd7d6911f14582f8c2369d3ed73517b8e48eb5a43981f7",
+              "sizeB": 310
+            }
+          ],
+          "keysTarget": 15,
+          "keysTranslated": 14,
+          "model": "gemini-4-neon-high",
+          "path": "packs/SpaceSalvageContracts/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:e4d1b41a1f2038c76a79d0d04f26fad0763311621806393aaab8a616829a98eb",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
         }
       ]
     },
@@ -11528,6 +11678,31 @@
           "path": "packs/SpaceY-Expanded/ko/variants/2026-12-10-gpt62sol-reviewed-yoon0618/",
           "srcSha256": "v1:sha256:303f25638dadf8f3e368c1718c80192732b9229aa2ee89081fdcd5fce39a9457",
           "variantId": "2026-12-10-gpt62sol-reviewed-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "SpecialDelivery",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "dc48648673721383124e60ec080de447514612dada0ea7d26f533a76d46ec61a",
+              "sizeB": 2692
+            },
+            {
+              "path": "pack.json",
+              "sha256": "438ef7d0378485326afdc1c1d9db08514642cf29b1d76b242e3e14d63445ddc6",
+              "sizeB": 304
+            }
+          ],
+          "keysTarget": 19,
+          "keysTranslated": 19,
+          "model": "gemini-4-neon-high",
+          "path": "packs/SpecialDelivery/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:2f246cdecaa718f1f4fb3f56a75b5a3845f61cc0e600a5b32db0db3d440ff480",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
         }
       ]
     },
@@ -12477,6 +12652,31 @@
       ]
     },
     {
+      "modId": "TheWorldBeyond",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "b6d9f9b2bd229d863e0f95d59249feca4cf6ce57cd4f1d9f53073792d51ecd7b",
+              "sizeB": 105288
+            },
+            {
+              "path": "pack.json",
+              "sha256": "516b6d08a613ab2bbbd55d2d6549ed4c5a049023553b9063601b5701a7ff455d",
+              "sizeB": 305
+            }
+          ],
+          "keysTarget": 915,
+          "keysTranslated": 913,
+          "model": "gemini-4-neon-high",
+          "path": "packs/TheWorldBeyond/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:a02700350fd4104887be76e849f35793baea96ee0bfcb7f5039e63f3c43ddd10",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
       "modId": "ThrottleMultiplier",
       "variants": [
         {
@@ -13367,6 +13567,31 @@
       ]
     },
     {
+      "modId": "local.AxialAerospaceLtd",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "be9fc88a3d74be0237856b7b7121cef99d5e838c83bf4e311d80e26b045c7a06",
+              "sizeB": 721
+            },
+            {
+              "path": "pack.json",
+              "sha256": "85eb9c2148e302b2b9999b3a000eee74895b7fb9db68fb4d8c5166ecec104188",
+              "sizeB": 310
+            }
+          ],
+          "keysTarget": 4,
+          "keysTranslated": 4,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.AxialAerospaceLtd/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:20c98ddb0f2c5fcf255a1469a91c1b4849fa8019449030bf6faa03eaa144dd39",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
       "modId": "local.B9PartSwitch",
       "variants": [
         {
@@ -13388,6 +13613,106 @@
           "path": "packs/local.B9PartSwitch/ko/variants/2026-11-12-gemini31flashlite-anon/",
           "srcSha256": "v1:sha256:ecd7c9c0a77d307565499d539e3a10b7df0793c4458c37c64146ca9a1dd6d5ab",
           "variantId": "2026-11-12-gemini31flashlite-anon"
+        }
+      ]
+    },
+    {
+      "modId": "local.BobCatInd",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "3ed4958e5b752f6911bfaf31b526a8341abba6f35717e2f52278ef86be5ba109",
+              "sizeB": 2316
+            },
+            {
+              "path": "pack.json",
+              "sha256": "3d4e4bf86044f61e06f88755b63e7e19b1d159c73c79557398fcfd9de2158ec4",
+              "sizeB": 304
+            }
+          ],
+          "keysTarget": 38,
+          "keysTranslated": 24,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.BobCatInd/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:7e2540868391b1fb91acb49e05f6261f4e6ef8336ace46798f862dd7167fc473",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.BrazilianEngines",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "295dbd038c3b7c4d29129f56313118d3bddd603836b571f6ce7c63a23e21d5de",
+              "sizeB": 30326
+            },
+            {
+              "path": "pack.json",
+              "sha256": "bbe55729e7a89cd03ada2b3f86430109622f4549e0ea72400c420683d9edfe24",
+              "sizeB": 313
+            }
+          ],
+          "keysTarget": 204,
+          "keysTranslated": 191,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.BrazilianEngines/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:48db76b9b75c180d520bf36c0123645affa4981612473608c047fb6213089b7c",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.CargoBIRDS",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "b0eea788aa30f14ae69163d20de816d8a62c15ce7d24e803168983264b059c4e",
+              "sizeB": 2911
+            },
+            {
+              "path": "pack.json",
+              "sha256": "6a7a7f2dd1f6c91d03106cf2b5611726bc59e680aafb5b7881568a0dea3107a0",
+              "sizeB": 305
+            }
+          ],
+          "keysTarget": 12,
+          "keysTranslated": 12,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.CargoBIRDS/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:274697a89e7a04175747e0ad62253707cbee0493b25719a7b0e59cce6031b6b0",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.ClusterOLanterns",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "e154e57db548c7a3fa8fc040db58e99d458394526a3ed292b579f8744c1e3bc8",
+              "sizeB": 609
+            },
+            {
+              "path": "pack.json",
+              "sha256": "2f577aaaaaff9716ef5734d6c7274c7c1ce215dc0de9cc1e2823617ccb27cbbb",
+              "sizeB": 309
+            }
+          ],
+          "keysTarget": 3,
+          "keysTranslated": 3,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.ClusterOLanterns/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:3ea75cffb62c7bdf76c6342acc92379af6684e216463f0114264a7834941a4e6",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
         }
       ]
     },
@@ -13417,6 +13742,56 @@
       ]
     },
     {
+      "modId": "local.Contract-Pack-Surface-Experiment-Package",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "a1fa1773c3b789be57d557794cc167b288aa0c42b16b32073ef0b8d9f89c27b6",
+              "sizeB": 14389
+            },
+            {
+              "path": "pack.json",
+              "sha256": "a47bb52b870cf569949f411c7892d2a6a1232df7919030a668b459e0643740c6",
+              "sizeB": 335
+            }
+          ],
+          "keysTarget": 77,
+          "keysTranslated": 77,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.Contract-Pack-Surface-Experiment-Package/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:4756a3f9841c5b98512525c7898e3c378b71c0a8e50e701913ce9f7943f06c8f",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.Dreamer",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "4c67eab66358c5688cbdca1ab07fc073337388bcd807c379c7ae6c76fca6ea4f",
+              "sizeB": 5200
+            },
+            {
+              "path": "pack.json",
+              "sha256": "f688d13b3c46674c943c0cb904d1a01ca242f305495bee378da8c2e0dc165506",
+              "sizeB": 302
+            }
+          ],
+          "keysTarget": 62,
+          "keysTranslated": 54,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.Dreamer/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:9e9934b2d68805dbeca8ddf025dea2414175dc634a5715c20039ce3bb5bcf7b9",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
       "modId": "local.DynamicBatteryStorage",
       "variants": [
         {
@@ -13442,6 +13817,236 @@
       ]
     },
     {
+      "modId": "local.EternoRest2000",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "c504805837157cbca93fc2812a3021dda38bb9a1298f6104a05e94dd46505487",
+              "sizeB": 683
+            },
+            {
+              "path": "pack.json",
+              "sha256": "e57a371347ca6d780098d3063d955478f8a126f204f85792a45ed802e26ab2de",
+              "sizeB": 307
+            }
+          ],
+          "keysTarget": 7,
+          "keysTranslated": 5,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.EternoRest2000/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:9685a8222c243abf77f96db532e283b69c886d99eb1a75b2042b570e8e352398",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.FTPLtd",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "1dd403c83c9e0d974a84ff9b34429611ce638ab68ecc5c8db08e57f9e4609fc8",
+              "sizeB": 2475
+            },
+            {
+              "path": "pack.json",
+              "sha256": "b91d54a6e00cc6b3ecdbe3614361777600c0b1f387dfa97f4245d67a9b6f188f",
+              "sizeB": 301
+            }
+          ],
+          "keysTarget": 43,
+          "keysTranslated": 39,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.FTPLtd/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:a187e206075ec8dd65da0d1b8d283b1eb95f267b5513aac069620f49c5deb5f4",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.InflatablePicoPorts",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "1c6b89e9fb919f54c6e1f313db31efd592798f55faf6281405430465a73983b6",
+              "sizeB": 457
+            },
+            {
+              "path": "pack.json",
+              "sha256": "cc3ae698aac7ff38f4f02e35ac9ca6b390b9d3f021a7ecce562aa1170f662648",
+              "sizeB": 312
+            }
+          ],
+          "keysTarget": 3,
+          "keysTranslated": 3,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.InflatablePicoPorts/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:39e8912a52e4ec36c95412aea55720a9291afbccb46d8b132f0ee9b99c695cf1",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.Kerbal-Galaxy-3",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "87b16d541ab4050796550063a56373841080b6613813a213ec322b2f2a36a3d2",
+              "sizeB": 13339
+            },
+            {
+              "path": "Patches/ResearchBodies.cfg",
+              "sha256": "5a61c07b912c3dce7a8adc83087b7a502445d4d9319d16c291880d6bc9315d11",
+              "sizeB": 6031
+            },
+            {
+              "path": "pack.json",
+              "sha256": "61be358785fb4567b0f011995abb03e989be3568e464f27c3681284a530be00e",
+              "sizeB": 312
+            }
+          ],
+          "keysTarget": 100,
+          "keysTranslated": 100,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.Kerbal-Galaxy-3/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:7026303d1016f9462efdedd949b7284e4f43debe72bd65f24bd09a9cdeb1f7d4",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.KerbalHacksLtd",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "0902e6acbe43a9d4ef6b651a04c3fbd73807cf76dd35e48d04a451ec5b653550",
+              "sizeB": 790
+            },
+            {
+              "path": "pack.json",
+              "sha256": "f8f0f9c4c9d63635e1286d5152f4b5c9cc44984ba5cd26387f9b1a56bb40c09b",
+              "sizeB": 308
+            }
+          ],
+          "keysTarget": 10,
+          "keysTranslated": 7,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.KerbalHacksLtd/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:beefabef1eb597c35e7c7cac46323ce5eb8f9d864212bdac6958bc696bb13e95",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.KerbalMaterialsCorp",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "693b6c42f41cb6ad2c70fb29351154f95f8e9369dad37fecfae420c8e6e681c0",
+              "sizeB": 772
+            },
+            {
+              "path": "pack.json",
+              "sha256": "8352eb62640a00283f7b2d7685c505c84fd83af94774c4a0f7535b41b5a0b240",
+              "sizeB": 312
+            }
+          ],
+          "keysTarget": 6,
+          "keysTranslated": 6,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.KerbalMaterialsCorp/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:65ebeaf6a2f091df0629ddbe319bc9f330da4a64f4850360f89a792c9f297050",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.LanderTek",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "f16882fdeeb284b42472f8fd0ab72bc3db136204ed79210f71878402c774109b",
+              "sizeB": 5596
+            },
+            {
+              "path": "pack.json",
+              "sha256": "1742273ac7266c28709fe93d8673b54a815db85b6582d75a0128f7ddf599f94a",
+              "sizeB": 304
+            }
+          ],
+          "keysTarget": 49,
+          "keysTranslated": 47,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.LanderTek/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:bbb40458086a82542735cb8b38713e2c6ee6337ef6fc59de7749817e550b5baa",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.LoftForge",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "a263d5a500fbceed66d8ef969d6581347df7fac29c54a387383879fc31862fbc",
+              "sizeB": 8555
+            },
+            {
+              "path": "pack.json",
+              "sha256": "7874466be579b0988f12ff92696de3472f5b78117960e0f5441fe8de0e31a340",
+              "sizeB": 306
+            }
+          ],
+          "keysTarget": 117,
+          "keysTranslated": 117,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.LoftForge/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:439f08352c5430e906ed09e0ba48ad8fa6b83b9c8b6396b16dcd4b42693414fb",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.LunaticAeronauticsLtd",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "599075daa500f7102272a0730153beb49c04b3efe582819c9bca81b1298c6819",
+              "sizeB": 966
+            },
+            {
+              "path": "pack.json",
+              "sha256": "6c615cbc587f932b3090ed1e371408246861ff3ad01c4bdfd965d2e1b1a3fd45",
+              "sizeB": 316
+            }
+          ],
+          "keysTarget": 10,
+          "keysTranslated": 10,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.LunaticAeronauticsLtd/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:955647871505373cc8bd6bdd360f67abe6697c47554544065e4502ad083355ed",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
       "modId": "local.NearFutureSpacecraft",
       "variants": [
         {
@@ -13463,6 +14068,231 @@
           "path": "packs/local.NearFutureSpacecraft/ko/variants/2026-11-12-gemini31flashlite-anon/",
           "srcSha256": "v1:sha256:7a61eb4e87a98d2da7f9e1a26ca20679477296c747e64e32f9e8f1bd0501a071",
           "variantId": "2026-11-12-gemini31flashlite-anon"
+        }
+      ]
+    },
+    {
+      "modId": "local.NukesTinyGirders",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "cda0a2085718186044bee0b799d18d4209040f48fb028b368e2f1410bf414b18",
+              "sizeB": 5276
+            },
+            {
+              "path": "pack.json",
+              "sha256": "dcd437d5c08669c45dcafb8760eb77186ee0c55c7df0d4f5416046135923b1e3",
+              "sizeB": 311
+            }
+          ],
+          "keysTarget": 40,
+          "keysTranslated": 40,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.NukesTinyGirders/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:4559e0482432036e6ce353ff39649a8e2fd2e7d39f976e276491f01315471a79",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.PicknPull",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "fa534726557e49cc7398f0ab0a4ddba4a27f51277b47c8278550cc0b4ab3c0ed",
+              "sizeB": 431
+            },
+            {
+              "path": "pack.json",
+              "sha256": "70dc048bf4f0fe014627ae404b6f1ed1d073c2c9221bf16e2292f4e2253e2a91",
+              "sizeB": 302
+            }
+          ],
+          "keysTarget": 3,
+          "keysTranslated": 3,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.PicknPull/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:a6e3e1240341bd7b259a8cd6228346fd3137ef835ae55bd384f6d0e9d8e77add",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.PortableScienceCrate",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "e4e3fe5a579b77e3864e8e160b7eee94733c4af83794358ca894cd1d715b255b",
+              "sizeB": 906
+            },
+            {
+              "path": "pack.json",
+              "sha256": "5ab070694cebe994d716c87095c4b477f913b077bc78a2a7183c87b65e51b2a5",
+              "sizeB": 313
+            }
+          ],
+          "keysTarget": 6,
+          "keysTranslated": 5,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.PortableScienceCrate/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:e72fa704b35ea6f3d4b54595794dfd24293b85cde0c28743ef875d1c08b84191",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.ProbiTronics",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "440f6af137e8be58164e3647338cecbb1405ab395ad36bef4426be8389e7ea4b",
+              "sizeB": 11777
+            },
+            {
+              "path": "pack.json",
+              "sha256": "7aeb4fa0f20406206dcfb727b6661927618558ebaa104991064ad384d951675a",
+              "sizeB": 307
+            }
+          ],
+          "keysTarget": 88,
+          "keysTranslated": 86,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.ProbiTronics/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:d73dd141a20f252da5a65036ab908c3a5b96f43041685f73f6fef7f92a18c7b9",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.Reforged-Materials-Redux",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "282595d420293ec3c74c6206ac2fd5fa4f9d1f510c34a9dd295e486ea51df24d",
+              "sizeB": 15583
+            },
+            {
+              "path": "pack.json",
+              "sha256": "9701910f64c1b70d63769e86d51a9d8cc5bb00ed8abf3fe328783df61abea1d4",
+              "sizeB": 321
+            }
+          ],
+          "keysTarget": 312,
+          "keysTranslated": 312,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.Reforged-Materials-Redux/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:22d1371babb25897ba029b9fafc47a467748658c6f36285a155ef16c264d71cf",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.RoverAntiGravitySystem",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "de58fa3e7815305674fc9a683c6cf7eb021e44b4c2f213a338788c283143764f",
+              "sizeB": 1254
+            },
+            {
+              "path": "pack.json",
+              "sha256": "e8b23d43bf9f28e663097df7805d6124980df0e5b88cdfbb4e4a1d51d38688a2",
+              "sizeB": 317
+            }
+          ],
+          "keysTarget": 15,
+          "keysTranslated": 13,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.RoverAntiGravitySystem/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:726a0e6e9fa5edff0bf6ed17f423701fba7fb9d4112585fe46b7ce9c53f8d59b",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.ShoAerospace",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "e6d45bc4d22adc26c142044409de0785bc4e0b9f9976e8ecc4ead37549e68b64",
+              "sizeB": 151827
+            },
+            {
+              "path": "pack.json",
+              "sha256": "49b583fd3b2b3ef6a3705d85a1c75349155da546c16f915f6efd7a4b157d7c00",
+              "sizeB": 311
+            }
+          ],
+          "keysTarget": 1098,
+          "keysTranslated": 1056,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.ShoAerospace/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:717f260bb0401fa45fb1b513ccc6cbcaafab0c246952a3d9747462fc986e70cf",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.TurretAttachments",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "1ba25cd6de644ae3878a3aebc3b1d5530e6a8ea11f9a4df2a97153036a47b16d",
+              "sizeB": 1863
+            },
+            {
+              "path": "pack.json",
+              "sha256": "e301fa508fd29eb106241b66fc7403a4d03e93697cec45c0f9d9673ed54121b2",
+              "sizeB": 312
+            }
+          ],
+          "keysTarget": 22,
+          "keysTranslated": 22,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.TurretAttachments/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:0ed63e06b8bf874b429e37963713a6048da17383b4ee056445bc15fd46df59c0",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
+        }
+      ]
+    },
+    {
+      "modId": "local.WhimChaser",
+      "variants": [
+        {
+          "files": [
+            {
+              "path": "Localization/ko.cfg",
+              "sha256": "fae35c15299fdbaaa698d52127b9be32e1a53132930b965a1b12c9fedd271354",
+              "sizeB": 1090
+            },
+            {
+              "path": "pack.json",
+              "sha256": "a27fe96b4c4e18d154a847b14dfb11b77815b67fb16f733f9e0e10336676c68a",
+              "sizeB": 304
+            }
+          ],
+          "keysTarget": 14,
+          "keysTranslated": 7,
+          "model": "gemini-4-neon-high",
+          "path": "packs/local.WhimChaser/ko/variants/2026-12-23-gemini4neon-yoon0618/",
+          "srcSha256": "v1:sha256:c7b6bd52ef2ab10817292e6bb18f62e721642c483e837ec059434f47eccb0e43",
+          "variantId": "2026-12-23-gemini4neon-yoon0618"
         }
       ]
     },
