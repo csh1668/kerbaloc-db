@@ -1,0 +1,10 @@
+{
+  "keys_target": 14,
+  "keys_translated": 7,
+  "lang": "ko",
+  "mod_id": "local.WhimChaser",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:c7b6bd52ef2ab10817292e6bb18f62e721642c483e837ec059434f47eccb0e43",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

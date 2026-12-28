@@ -1,0 +1,10 @@
+{
+  "keys_target": 100,
+  "keys_translated": 100,
+  "lang": "ko",
+  "mod_id": "local.Kerbal-Galaxy-3",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:7026303d1016f9462efdedd949b7284e4f43debe72bd65f24bd09a9cdeb1f7d4",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

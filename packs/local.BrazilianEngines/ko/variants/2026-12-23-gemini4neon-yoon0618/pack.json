@@ -1,0 +1,10 @@
+{
+  "keys_target": 204,
+  "keys_translated": 191,
+  "lang": "ko",
+  "mod_id": "local.BrazilianEngines",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:48db76b9b75c180d520bf36c0123645affa4981612473608c047fb6213089b7c",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}

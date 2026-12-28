@@ -1,0 +1,10 @@
+{
+  "keys_target": 4,
+  "keys_translated": 4,
+  "lang": "ko",
+  "mod_id": "local.AxialAerospaceLtd",
+  "model": "gemini-4-neon-high",
+  "schema": "kerbaloc/pack@1",
+  "src_sha256": "v1:sha256:20c98ddb0f2c5fcf255a1469a91c1b4849fa8019449030bf6faa03eaa144dd39",
+  "variant_id": "2026-12-23-gemini4neon-yoon0618"
+}
